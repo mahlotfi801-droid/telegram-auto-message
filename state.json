@@ -1,7 +1,7 @@
 {
     "morning": "2026-12-25",
     "afternoon": "2026-12-25",
-    "night": "2026-12-25",
+    "night": "2026-12-26",
     "evening1": "2026-12-25",
     "evening2": "2026-12-25",
     "evening3": "2026-12-25",
@@ -9,7 +9,7 @@
     "evening5": "2026-12-25",
     "morning_index": 69,
     "afternoon_index": 69,
-    "night_index": 79,
+    "night_index": 80,
     "evening1_index": 70,
     "evening2_index": 70,
     "evening3_index": 59,
