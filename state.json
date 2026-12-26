@@ -5,7 +5,7 @@
     "evening1": "2026-12-26",
     "evening2": "2026-12-26",
     "evening3": "2026-12-25",
-    "evening4": "2026-12-25",
+    "evening4": "2026-12-26",
     "evening5": "2026-12-25",
     "morning_index": 70,
     "afternoon_index": 70,
@@ -13,6 +13,6 @@
     "evening1_index": 71,
     "evening2_index": 71,
     "evening3_index": 59,
-    "evening4_index": 82,
+    "evening4_index": 83,
     "evening5_index": 76
 }
